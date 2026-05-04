@@ -1,0 +1,20 @@
+{
+    "experiment_name": "fleettrack-fuel-cost",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 297.2664101546479,
+            "rmse": 333.9685741589962,
+            "r2": 0.9170380452396875
+        },
+        {
+            "name": "RandomForest",
+            "mae": 306.4433727142658,
+            "rmse": 352.2613364911606,
+            "r2": 0.907700844255296
+        }
+    ],
+    "best_model": "LinearRegression",
+    "best_metric_name": "rmse",
+    "best_metric_value": 333.9685741589962
+}

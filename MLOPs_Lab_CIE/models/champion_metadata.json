@@ -1,0 +1,17 @@
+{
+    "model_name": "LinearRegression",
+    "feature_columns": [
+        "trip_distance_km",
+        "vehicle_age_years",
+        "load_weight_tons",
+        "route_type"
+    ],
+    "target_column": "fuel_cost",
+    "test_size": 0.2,
+    "random_state": 42,
+    "selection_metric": "rmse",
+    "selection_metric_value": 333.9685741589962,
+    "trained_on_rows": 45,
+    "promotion_metric": "mae",
+    "promotion_improvement": 105.85037011957581
+}
